@@ -67,9 +67,7 @@ Heatmap of restaurant type vs online ordering availability
 Most restaurants fall under a few popular categories like Buffet and Delivery.
 Online ordering has a noticeable impact on ratings.
 Certain restaurants receive significantly more votes, indicating popularity.
-👨‍💻 Author
-Hritik Saini – Sr Analyst / Software Engineer
-Feel free to connect or contribute!
+
 
 📄 License
 This project is open-source and available under the MIT License.
